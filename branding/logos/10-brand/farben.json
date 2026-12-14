@@ -1,0 +1,50 @@
+{
+  "marke": "PinkStarOS",
+  "farben": [
+    {
+      "name": "pink",
+      "hex": "#FF3D81",
+      "wofuer": "Hauptton: Stern und Unterzeile"
+    },
+    {
+      "name": "pink-hell",
+      "hex": "#FFC4D3",
+      "wofuer": "Lichtseite des Sterns"
+    },
+    {
+      "name": "pink-dunkel",
+      "hex": "#C13A5C",
+      "wofuer": "Schattenseite des Sterns, Ende der Unterzeile"
+    },
+    {
+      "name": "wein",
+      "hex": "#7A1535",
+      "wofuer": "Kontur des Sterns"
+    },
+    {
+      "name": "nacht",
+      "hex": "#3A0818",
+      "wofuer": "Schatten in Kacheln und Hintergründen"
+    },
+    {
+      "name": "tinte",
+      "hex": "#0B0B0F",
+      "wofuer": "Schrift auf Hell, dunkler Grund"
+    },
+    {
+      "name": "grau",
+      "hex": "#6E6E7E",
+      "wofuer": "Lichtseite der Schrift auf Hell"
+    },
+    {
+      "name": "hellgrau",
+      "hex": "#C4C4D2",
+      "wofuer": "Schattenseite der Schrift auf Dunkel"
+    },
+    {
+      "name": "weiss",
+      "hex": "#FFFFFF",
+      "wofuer": "Schrift auf Dunkel, heller Grund"
+    }
+  ]
+}

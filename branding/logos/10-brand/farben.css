@@ -1,0 +1,14 @@
+:root {
+  --pso-pink: #FF3D81; /* Hauptton: Stern und Unterzeile */
+  --pso-pink-hell: #FFC4D3; /* Lichtseite des Sterns */
+  --pso-pink-dunkel: #C13A5C; /* Schattenseite des Sterns, Ende der Unterzeile */
+  --pso-wein: #7A1535; /* Kontur des Sterns */
+  --pso-nacht: #3A0818; /* Schatten in Kacheln und Hintergründen */
+  --pso-tinte: #0B0B0F; /* Schrift auf Hell, dunkler Grund */
+  --pso-grau: #6E6E7E; /* Lichtseite der Schrift auf Hell */
+  --pso-hellgrau: #C4C4D2; /* Schattenseite der Schrift auf Dunkel */
+  --pso-weiss: #FFFFFF; /* Schrift auf Dunkel, heller Grund */
+  --pso-stern: linear-gradient(180deg, #FFC4D3, #FF3D81 45%, #C13A5C);
+  --pso-unterzeile: linear-gradient(180deg, #FF3D81, #C13A5C);
+  --pso-font-unterzeile: 'Moritz Code', ui-monospace, monospace;
+}
