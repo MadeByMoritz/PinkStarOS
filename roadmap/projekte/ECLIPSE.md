@@ -1,6 +1,6 @@
-# Nebel — APT-Archiv, Paketbuilds und Release-Infrastruktur
+# Eclipse — APT-Archiv, Paketbuilds und Release-Infrastruktur
 
-Arbeitsname, Repo MadeByMoritz/moritz-nebel. aptly ist das Backend; kein eigener Repository-Server-Code nötig. GitHub ist Quell-/Release-Plattform, MoritzLabs hostet veröffentlichte signierte APT-Metadaten und DEBs (konkrete Domain noch offen).
+Arbeitsname, Repo MadeByMoritz/Eclipse. aptly ist das Backend; kein eigener Repository-Server-Code nötig. GitHub ist Quell-/Release-Plattform, MoritzLabs hostet veröffentlichte signierte APT-Metadaten und DEBs (konkrete Domain noch offen).
 
 - [ ] Pro Paket: upstream repo, Release-Tag/Commit, erwartete Artefakte, Architektur, SHA256, Herkunftsnachweis, Lizenz, Build-Rezept.
 - [ ] GitHub Release beobachten/auf Knopfdruck importieren; nur erlaubte Repositories/Tags, Artefakte validieren; bei Bedarf selbst in sauberem Debian 13 bauen.
@@ -13,4 +13,4 @@ Arbeitsname, Repo MadeByMoritz/moritz-nebel. aptly ist das Backend; kein eigener
 - [ ] Self-hosted Runner oder lokale isolierte Proxmox-VM, ephemere Container, rootless soweit möglich; fremde PRs ohne Heimnetz-/Signierzugriff.
 - [ ] Reproduzierbare Builds, Cargo.lock, vendoring/prüfbare Rust-Quellen, Build-Toolchain-Versionen, getrennte Source-Pakete.
 - [ ] QEMU-Install-/Upgrade-Smoke-Tests vor Stable; signierte ISO-Prüfsummen und Downloadserver.
-- [ ] Restore-Test für Repository, Schlüsselwechseltest, CDN-Ausfalltest; Debian-Sicherheitsupdates bleiben bei Nebel-Ausfall erreichbar.
+- [ ] Restore-Test für Repository, Schlüsselwechseltest, CDN-Ausfalltest; Debian-Sicherheitsupdates bleiben bei Eclipse-Ausfall erreichbar.

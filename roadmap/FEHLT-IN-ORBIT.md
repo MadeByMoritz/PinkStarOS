@@ -67,16 +67,16 @@ Quellen am genannten Stand: [HANDOFF](https://github.com/MadeByMoritz/orbit/blob
 - [ ] Separater Sperrbildschirm-Hintergrund (optional).
 - [ ] Startmenü angeheftet/zuletzt benutzt in Einstellungen verwalten; vorhandenes Kontextmenü erhalten.
 - [ ] Schriftartenverwaltung/Fallbacks; Moritz Fonts bleiben Standard.
-- [ ] Installierte Pakete und optionale Features höchstens als Systemübersicht, kein Store/Katalog; Apsis CLI bleibt Installationsweg.
-- [ ] Weitere Anmeldeoptionen (PIN nur mit sicherem Konzept), Backup-Verknüpfung zu Umbra.
+- [ ] Installierte Pakete und optionale Features höchstens als Systemübersicht, kein Store/Katalog; PinkPkg CLI bleibt Installationsweg.
+- [ ] Weitere Anmeldeoptionen (PIN nur mit sicherem Konzept), Backup-Verknüpfung zu Sanctuary.
 - [ ] Live-Untertitel, Terminal-Inhalt/Screenreader ohne Fokus (P2).
 - [ ] Verschlüsselte Wechseldatenträger: LUKS und BitLocker via UDisks2/geeignete Backends, Passwortdialog, sicheres Aushängen, klare Fehler.
 - [ ] Geräteverschlüsselungsstatus, optional Gerät-finden nur mit separater Entscheidung und Datenschutzkonzept.
-- [ ] Systemupdate-Seite: Apsis/apt-Status, Sicherheitsupdates, Neustarthinweis, Releaseupgrade; kein App-Store.
+- [ ] Systemupdate-Seite: PinkPkg/apt-Status, Sicherheitsupdates, Neustarthinweis, Releaseupgrade; kein App-Store.
 - [ ] Zenit-Hardwareseite, fwupd, Treiber-/Firmwarestatus, Recovery-Verknüpfung.
 - [ ] Schlüsselbund/Secret Service für WLAN/VPN/App-Zugangsdaten; prüfen ob bereits vorhandenes Backend geeignet ist.
 
-## P1 — Parallax / Phone Link: Orbit-Seite
+## P1 — StarSync / Phone Link: Orbit-Seite
 
 Vorhanden: MTP, QR-Widget, Notification-Buttons, ext-data-control, ScreenCast, Encoder, VirtualOutput, Present, Lock-Ereignisse. Netzwerkdienst bleibt getrennt vom Compositor.
 
@@ -86,12 +86,12 @@ Vorhanden: MTP, QR-Widget, Notification-Buttons, ext-data-control, ScreenCast, E
 - [ ] Verbindungsabbruch, Absturz, Lock, Suspend, Logout, Monitor-Hotplug: sofort Eingabe zurückgeben und alle gedrückten Tasten/Buttons lösen.
 - [ ] ScreenCast-Zugriff über Zustimmung und eindeutige aktive Freigabe; Leiste Shared um Eingabe erweitern, Stop-Knopf; bestehende Chromium-Hinweisunterdrückung darf Indikator nicht entfernen.
 - [ ] orbit-lock: optionales Challenge-Response mit registriertem Geräteschlüssel, Benutzerbestätigung, einmalige Nonce, Ablauf/Replay-Schutz, erst nach erster Passwortanmeldung; nur Lock-Prozess darf entsperren; standardmäßig aus.
-- [ ] orbit-files: Senden an Parallax, Netzwerkdatei-Browser/Transferstatus und Konflikte; MTP ohne Companion weiterhin.
+- [ ] orbit-files: Senden an StarSync, Netzwerkdatei-Browser/Transferstatus und Konflikte; MTP ohne Companion weiterhin.
 - [ ] orbit-settings: gekoppelte Geräte, Berechtigungen pro Feature, widerrufen, Netzwerkstatus, Eingabe-Barrieren.
 - [ ] orbit-panel: Gerätestatus und Batterie, Verbindung/Freigabe/Abbruch; keine Inhaltsvorschau im Lock.
 - [ ] Clipboard-Integration: Text/Bilder, Loop-Vermeidung, Limits; sensible Inhalte nicht automatisch übertragen.
 - [ ] Dokumentierte versionierte Schnittstellen und Integrationstests mit Dummy-Client; Netzwerkparser/QUIC nicht im Compositor.
-- [ ] Geräteübergreifende Eingabe, Webcam (PipeWire), Mediensteuerung und Anrufe mit Parallax integrieren; siehe [Parallax](projekte/PARALLAX.md).
+- [ ] Geräteübergreifende Eingabe, Webcam (PipeWire), Mediensteuerung und Anrufe mit StarSync integrieren; siehe [StarSync](projekte/STARSYNC.md).
 
 ## P1/P2 — Protokolle und Fremdprogramme (Audit, nicht alles fehlt)
 

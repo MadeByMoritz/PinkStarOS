@@ -26,7 +26,7 @@ P0. Hauptrepo koordiniert Versionen, Pakete, Defaults und Installer-Medium. Debi
 - [ ] pinkstaros-desktop: orbit-desktop + mzed + notwendige Systempakete; kein Browser-Zwang, Installer setzt gewählten Browser.
 - [ ] pinkstaros-minimal: Basis; pinkstaros-standard: bewusst schlanke Standardausstattung.
 - [ ] pinkstaros-installer / pinkstaros-boot-theme / pinkstaros-recovery / pinkstaros-welcome / pinkstaros-drivers / pinkstaros-security / pinkstaros-docs: später nach Projektzuständigkeit.
-- [ ] apsis, perihel, parallax, aurora, umbra, zenit, optional quasar und moritzedit-neo als getrennte Pakete; Orbit-Paketnamen unverändert lassen.
+- [ ] PinkPkg, Sputnik Bootmanager, StarSync, Daybreak, Sanctuary, Zenit und MoritzEdit Neo als getrennte Pakete; kein separates Browser-Brandingpaket; Orbit-Paketnamen unverändert lassen.
 - [ ] Debian Policy, Depends/Recommends, Conflicts/Replaces nur falls nötig, systemd units, trigger, maintainer scripts, Manpages, Lizenzdateien, upgrade/remove/purge testen.
 
 ## Systemdienste
@@ -34,12 +34,12 @@ P0. Hauptrepo koordiniert Versionen, Pakete, Defaults und Installer-Medium. Debi
 - [ ] MoritzLabs-DNS/NTP/NTS nach Orbit-Vorgaben integrieren; DHCP/manuelle/802.1X-Netz-DNS priorisierbar, Captive Portal, Offline und Ausfall testen; kein harter Zwang zu eigenen Diensten.
 - [ ] DNS-Privacy, NTS-Zertifikate/Bootstrapping der Uhr, IPv4/IPv6, sinnvolle Fallbacks.
 - [ ] Firewall, AppArmor, keine unnötigen Listener; SSH nur explizit aktivieren.
-- [ ] Systemupdates über Debian und Nebel; Apsis als CLI, Orbit als Status-UI; keine App-spezifischen Updater erzwingen.
+- [ ] Systemupdates über Debian und Eclipse; PinkPkg als CLI, Orbit als Status-UI; keine App-spezifischen Updater erzwingen.
 - [ ] Erstes Booten, Recovery, Installer und Release-Pipeline verknüpfen.
 
 ## Installationsmedium
 
-Kein allgemeines Live-OS. Nova startet aus einem minimalen Installer-System und schreibt PinkStarOS auf den Datenträger. Bootfähige Hybrid-ISO und USB, UEFI/BIOS, signierte Bootkette prüfen. Offline-Installationsbasis und optionale Netzwerkdownloads. Details in [Nova](projekte/NOVA.md), [Perihel](projekte/PERIHEL.md).
+Kein allgemeines Live-OS. Kosmos startet aus einem minimalen Installer-System und schreibt PinkStarOS auf den Datenträger. Bootfähige Hybrid-ISO und USB, UEFI/BIOS, signierte Bootkette prüfen. Offline-Installationsbasis und optionale Netzwerkdownloads. Details in [Kosmos](projekte/KOSMOS.md), [Sputnik Bootmanager](projekte/SPUTNIK.md).
 
 ## Abnahme
 

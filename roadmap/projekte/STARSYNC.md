@@ -1,13 +1,13 @@
-# Parallax — Phone Link
+# StarSync — Phone Link
 
-Arbeitsname Repo MadeByMoritz/moritz-parallax. Kombination aus KDE-Connect-artiger Verbindung, scrcpy-artigem Mirroring und Universal Control. Desktop Rust/Orbit Kit, Android-Companion optional Kotlin; zunächst PinkStarOS-Ziel, andere Desktops/OS erst später. MTP und expliziter ADB-Modus sollen auch ohne Companion nutzbar sein.
+Arbeitsname Repo MadeByMoritz/StarSync. Kombination aus KDE-Connect-artiger Verbindung, scrcpy-artigem Mirroring und Universal Control. Desktop Rust/Orbit Kit, Android-Companion optional Kotlin; zunächst PinkStarOS-Ziel, andere Desktops/OS erst später. MTP und expliziter ADB-Modus sollen auch ohne Companion nutzbar sein.
 
 ## MVP
 
 - [ ] Geräteübersicht, Name, Icon, Akku/Ladestatus, Online/Offline, QR-Pairing, Widerruf, Verbindungsdiagnose.
-- [ ] mDNS (_orbit-handy._tcp oder versionierte Parallax-ID), BLE nur Discovery/kleine Nachrichten, WLAN/USB als Datenkanal; keine verpflichtende Cloud, kein Konto.
+- [ ] mDNS (_orbit-handy._tcp oder versionierte StarSync-ID), BLE nur Discovery/kleine Nachrichten, WLAN/USB als Datenkanal; keine verpflichtende Cloud, kein Konto.
 - [ ] QR authentifiziert öffentliche Schlüssel auf beiden Seiten, TLS 1.3/mTLS bzw. QUIC, versioniertes CBOR, Capability-Negotiation, Replay-/DoS-Limits, Schlüssel in Android Keystore/Secret Service.
-- [ ] Lokaler Session-Dienst orbit-handy bzw. parallaxd (Schnittstelle mit Orbit abstimmen); kein Netzwerkparser im Compositor.
+- [ ] Lokaler Session-Dienst `starsyncd` (Schnittstelle mit Orbit abstimmen); kein Netzwerkparser im Compositor.
 - [ ] Benachrichtigungen weiterleiten, antworten über verfügbare RemoteInput-Aktionen, wegwischen, Filter pro App; private Inhalte auf Lockscreen ausblenden.
 - [ ] Clipboard Text/Bilder mit Opt-in, Größenlimits, Loop-Schutz; Android erlaubt Hintergrundlesen nicht allgemein; Vordergrund/Quick-Settings/IME nur mit klarer Zustimmung.
 - [ ] Dateien/Links in beide Richtungen, Share-Sheet, Dateimanager-Kontextmenü, Empfängerbestätigung, Pfadvalidierung, Konflikte, Prüfsummen, Fortschritt, Abbruch, keine automatische Ausführung.

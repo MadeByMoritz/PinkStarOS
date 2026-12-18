@@ -1,6 +1,6 @@
-# Perihel — Bootdesign und Rust-Bootsplash
+# Sputnik Bootmanager — Bootdesign und Rust-Bootsplash
 
-Arbeitsname Repo MadeByMoritz/moritz-perihel. Eigenes GRUB-Theme und eigener Bootsplash statt Plymouth als Ziel. Kein eigener Bootloader. Retro-3D-Stern im Stil der 90er/2000er, PinkStarOS-Logo, dunkle Farben, dezenter Glanz.
+Geplantes Repo MadeByMoritz/Sputnik-Bootmanager; Name und Zugriff müssen bestätigt werden. Eigenes GRUB-Theme und eigener Bootsplash statt Plymouth als Ziel. Kein eigener Bootloader. Retro-3D-Stern im Stil der 90er/2000er, PinkStarOS-Logo, dunkle Farben, dezenter Glanz.
 
 - [ ] GRUB-Theme mit eigenem Hintergrund, Logo, Menü, Recovery/älterer Kernel, UEFI-Einstellungen falls verfügbar, lesbare Schrift und Kontrast.
 - [ ] Fallback auf normales GRUB-Textmenü bei unsupported Grafik, unterschiedliche Auflösungen und Tastaturbedienung.

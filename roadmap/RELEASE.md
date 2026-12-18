@@ -19,12 +19,12 @@
 
 - [ ] 24h Orbit-Dauerlauf; RSS/PSS und GPU getrennt, Reconnect-/Suspend-Stress, keine Endlosschleifen.
 - [ ] Font-Fallback und Tests: Moritz Fonts 1.2.1, statische/variable nicht doppelt; Emoji, CJK, RTL, Kombinationen in Komet, Gtk/Qt, Browser, Druck. Weitere Plattformtests laut fonts/docs/ungeprueft.md; kyrillisch/griechisch, Code-Italic, Ligaturen, Kapitälchen optional.
-- [ ] Parallax: Pairing/Revocation, Rechte, Android-Versionen, Lock/Disconnect, Fuzzing, Dateitransfer, Audio/Video, optional ADB.
-- [ ] Aurora/Zenit/Umbra: Offline, Fehler, Barrierefreiheit, Rechte, Recovery und tatsächlicher Restore.
-- [ ] Perihel: verschlüsselter Boot, KMS/VT-Übergabe, Text-Fallback, kein Bootblocker.
+- [ ] StarSync: Pairing/Revocation, Rechte, Android-Versionen, Lock/Disconnect, Fuzzing, Dateitransfer, Audio/Video, optional ADB.
+- [ ] Daybreak/Zenit/Sanctuary: Offline, Fehler, Barrierefreiheit, Rechte, Recovery und tatsächlicher Restore.
+- [ ] Sputnik Bootmanager: verschlüsselter Boot, KMS/VT-Übergabe, Text-Fallback, kein Bootblocker.
 - [ ] Release-Kanäle und Upgrade-Migrationen dokumentieren; Debian 14 erst nach Veröffentlichung und Abnahme.
 - [ ] Kein öffentliches Versprechen von vollständiger Hardwarekompatibilität ohne reale Tests.
 
 ## Betriebsmodell
 
-Nebel auf MoritzLabs-Infrastruktur; Buildworker isoliert vom Signiersystem und privaten Netz. GitHub als Quellplattform. Stable nur nach Review und Test; Security-Fixes beschleunigt aber geprüft. Kein Software Store. Benutzer können APT und Browser-Downloads frei verwenden. Status-/Download-/Docs-Domains erst festlegen, wenn eingerichtet. Supportzeitraum und Release-Namen noch offen.
+Eclipse auf MoritzLabs-Infrastruktur; Buildworker isoliert vom Signiersystem und privaten Netz. GitHub als Quellplattform. Stable nur nach Review und Test; Security-Fixes beschleunigt aber geprüft. Kein Software Store. Benutzer können APT und Browser-Downloads frei verwenden. Status-/Download-/Docs-Domains erst festlegen, wenn eingerichtet. Supportzeitraum und Release-Namen noch offen.

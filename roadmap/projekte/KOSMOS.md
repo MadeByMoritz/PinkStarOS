@@ -1,6 +1,6 @@
-# Nova — PinkStarOS Installer
+# Kosmos — PinkStarOS Installer
 
-Arbeitsname Repo MadeByMoritz/moritz-nova. Rust + Orbit Kit, Installer-only ISO, kein normaler Live-Desktop. Schlanke Installationsumgebung mit Grafik/Software-Rendering und Netzwerk. Root-Backend getrennt von UI.
+Arbeitsname Repo MadeByMoritz/Kosmos. Rust + Orbit Kit, Installer-only ISO, kein normaler Live-Desktop. Schlanke Installationsumgebung mit Grafik/Software-Rendering und Netzwerk. Root-Backend getrennt von UI.
 
 ## Installationsablauf
 
@@ -12,9 +12,9 @@ Arbeitsname Repo MadeByMoritz/moritz-nova. Rust + Orbit Kit, Installer-only ISO,
 - [ ] GPT/ESP und BIOS-Boot-Partition wenn nötig; ext4 Standard, optional Btrfs, Swapfile/Partition, LUKS2, Wiederherstellungshinweise.
 - [ ] Bestehende ESP wiederverwenden ohne Formatierung wenn gewählt; Windows/BitLocker/hibernierte NTFS-Dateisysteme erkennen, keine riskante Verkleinerung ohne geprüften Weg und Backup-Hinweis.
 - [ ] Benutzer, Computername, Passwort, Admin, optional Autologin mit Warnung; sichere Passwortübergabe, kein Logging.
-- [ ] Browserauswahl: Chromium mit optionalem Quasar-Theme, Chrome, Firefox, Tor Browser (Offline/Redistribution je Browser prüfen, optionaler Download nach Install). Keine Store-/Office-Auswahl.
+- [ ] Browserauswahl: Debian-Chromium/Chromium, Chrome, Firefox oder Tor Browser (Offline/Redistribution je Browser prüfen, optionaler Download nach Installation). Keine Store-/Office-Auswahl und kein separates Browser-Brandingpaket.
 - [ ] Rootfs extrahieren bzw. aus geprüften Paketen installieren; fstab/crypttab, initramfs, Kernel, GRUB, locale, Netzwerk, Paketquellen, Benutzer, Dienste, Orbit-Greeter.
-- [ ] Perihel und Aurora integrieren; Installationsprotokoll ohne sensible Inhalte; Reboot, Installationsmedium entfernen.
+- [ ] Sputnik Bootmanager und Daybreak integrieren; Installationsprotokoll ohne sensible Inhalte; Reboot, Installationsmedium entfernen.
 - [ ] Bei Fehlschlag nachvollziehbarer Schritt, Log-Export, kontrolliertes Unmount/Cleanup, klare Aussage ob Disk bereits verändert wurde. Kein falsches Rollback-Versprechen.
 
 ## Technik

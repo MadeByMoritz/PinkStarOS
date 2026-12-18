@@ -2,7 +2,7 @@
 
 <h1 align="center">PinkStarOS</h1>
 
-<p align="center">Geplante Linux-Distribution auf Debian-Basis. In diesem Repo liegen bisher das Branding und die Schriften.</p>
+<p align="center">Geplante Linux-Distribution auf Debian 13. Dieses Repository koordiniert Identität, Branding, Schriften, Rootfs-/Paketplanung und Release-Integration.</p>
 
 ---
 
@@ -19,6 +19,7 @@ mit denen die Oberfläche gesetzt wird.
 |---|---|
 | [`branding/`](branding/README.md) | Marke PinkStarOS: Logo, Stern, Schriftzug, Favicons, App-Icons, Social-Bilder, 15 Hintergründe in 16:9, 16:10 und 4:3, Brand-Tafeln, Farben, Regeln und die Bau-Skripte |
 | [`fonts/`](fonts/README.md) | Moritz Fonts 1.2.1: Moritz Pulse, Moritz Beat, Moritz Beat Italic und Moritz Code als TTF, OTF, variable Fonts und WOFF2, dazu die Einrichtung für Linux |
+| [`roadmap/`](roadmap/README.md) | Vollständige System-, Paket-, Release- und Repository-Vorbereitung |
 
 ## Schnell finden
 
@@ -37,7 +38,7 @@ mit denen die Oberfläche gesetzt wird.
 
 | Teil | Quelle | Was hier liegt |
 |---|---|---|
-| Branding | [`MadeByMoritz/Styleguide-for-all`](https://github.com/MadeByMoritz/Styleguide-for-all), Ordner `pinkstaros/` | Kopie vom 14.12.2026 |
+| Branding | [`MadeByMoritz/styleguide-for-all`](https://github.com/MadeByMoritz/styleguide-for-all), Ordner `pinkstaros/` | Kopie vom 14.12.2026 |
 | Schriften | [`MadeByMoritz/fonts`](https://github.com/MadeByMoritz/fonts), Version 1.2.1 | die fertigen Schriftdateien, ohne Quellen und Schriftproben |
 
 Geändert wird an der Quelle, hierher wird kopiert.
