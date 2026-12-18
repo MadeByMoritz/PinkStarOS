@@ -1,6 +1,6 @@
 # Styleguide-for-all
 
-Dieses Dokument hält lokale Vorschläge für PinkStarOS-Komponenten fest. Das bestehende Repository `styleguide-for-all` ist ausschließlich lesbar; seine genaue Adresse und Zugänglichkeit sind zu bestätigen. Es wird nicht beschrieben; ein Pull Request dorthin setzt ausdrückliche vorherige Zustimmung voraus. Diese lokale Planung ist nicht der autoritative Styleguide.
+Dieses Dokument hält lokale Vorschläge für PinkStarOS-Komponenten fest. Das bestehende Repository `styleguide-for-all` ist ausschließlich lesbar; es ist unter [MadeByMoritz/Styleguide-for-all](https://github.com/MadeByMoritz/Styleguide-for-all) erreichbar und privat. Es wird nicht beschrieben; ein Pull Request dorthin setzt ausdrückliche vorherige Zustimmung voraus. Diese lokale Planung ist nicht der autoritative Styleguide.
 
 ## Orbit-Schnittstelle
 

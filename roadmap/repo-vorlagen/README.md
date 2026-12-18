@@ -1,12 +1,18 @@
 # Vorlagen für die Komponenten-Repositories
 
-Diese Dateien sind **lokale Vorbereitungen**. Sie wurden noch nicht in den Ziel-Repositories veröffentlicht: Der Git-Push nach `MadeByMoritz/Kosmos` wurde vom aktiven Session-Zugang mit HTTP 403 abgelehnt. Die tatsächliche Schreibfreigabe muss vor der Veröffentlichung geprüft werden.
+Diese Dateien bleiben Vorlagen. Die erweiterten Dokumente liegen seit 18.12.2026 in neun offenen Draft-PRs; sie sind noch nicht in die jeweiligen Default-Branches gemergt. Die Komponentenfunktionen und die Neo-GUI sind nicht implementiert.
 
-| Ziel | Inhalt | Besonderheiten |
-|---|---|---|
-| Kosmos, Eclipse, PinkPkg, Sanctuary, Zenit, Daybreak, StarSync | `README.md`, `PLAN.md`, `AGENTS.md` | Neue Repositories sind derzeit leer; vor Veröffentlichung erneut prüfen. |
-| Sputnik-Bootmanager | `README.md`, `PLAN.md`, `AGENTS.md` | Repository war für die Session nicht auffindbar; exakten Namen und Zugriff prüfen. |
-| MoritzEdit-Neo | `NEO-PLAN.md`, `AGENTS.md`, `README-ERGAENZUNG.md` | Bestehender Fork mit Code; nichts überschreiben. Plan als `docs/NEO-PLAN.md` ergänzen und README-Hinweis integrieren. Bestehende Lizenz, Historie und Dateien erhalten. |
+| Ziel | Status |
+|---|---|
+| Kosmos | [Draft-PR #1](https://github.com/MadeByMoritz/Kosmos/pull/1) |
+| Eclipse | [Draft-PR #1](https://github.com/MadeByMoritz/Eclipse/pull/1) |
+| PinkPkg | [Draft-PR #1](https://github.com/MadeByMoritz/PinkPkg/pull/1) |
+| Sputnik-Bootmanager | [Draft-PR #1](https://github.com/MadeByMoritz/Sputnik-Bootmanager/pull/1) |
+| Sanctuary | [Draft-PR #1](https://github.com/MadeByMoritz/Sanctuary/pull/1) |
+| Zenit | [Draft-PR #1](https://github.com/MadeByMoritz/Zenit/pull/1) |
+| Daybreak | [Draft-PR #1](https://github.com/MadeByMoritz/Daybreak/pull/1) |
+| StarSync | [Draft-PR #1](https://github.com/MadeByMoritz/StarSync/pull/1) |
+| MoritzEdit-Neo | [Draft-PR #1](https://github.com/MadeByMoritz/MoritzEdit-Neo/pull/1) |
 
 `styleguide-for-all` und Orbit sind ausschließlich Referenzen und **keine Veröffentlichungsziele**. Das Styleguide-Repository darf nicht beschrieben werden; ein Pull Request dort nur nach vorheriger ausdrücklicher Zustimmung.
 

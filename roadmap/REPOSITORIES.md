@@ -8,16 +8,16 @@
 | [MadeByMoritz/orbit](https://github.com/MadeByMoritz/orbit) | vorhanden/public | read-only Referenz für Desktop-, Compositor-, Shell-, Greeter- und Portal-Entwicklung | nicht kopieren, nicht forken |
 | [MadeByMoritz/MoritzEdit](https://github.com/MadeByMoritz/MoritzEdit) | vorhanden/public | Upstream-Quelle für TUI und Editor-Core | nicht direkt ändern |
 | [MadeByMoritz/fonts](https://github.com/MadeByMoritz/fonts) | vorhanden/public | Font-Quellen und Release-Artefakte | read-only außerhalb dieses Repository |
-| styleguide-for-all | vorhanden laut Eigentümer; Adresse/Zugriff nicht bestätigt | gemeinsamer Styleguide | ausschließlich lesbar; kein Push, PR nur nach vorheriger Zustimmung |
-| [MadeByMoritz/Kosmos](https://github.com/MadeByMoritz/Kosmos) | public, leer | Rust-/Orbit-Kit-Installer und Installer-ISO | Vorlagen lokal; Push mit HTTP 403 abgelehnt |
-| [MadeByMoritz/Eclipse](https://github.com/MadeByMoritz/Eclipse) | public, leer | aptly, Paketquellen, signierte Releases, SBOM und Release-Pipeline | Vorlagen lokal |
-| [MadeByMoritz/PinkPkg](https://github.com/MadeByMoritz/PinkPkg) | public, leer | PinkStarOS-Paketverwaltung und Systemupdate-CLI | Vorlagen lokal |
-| MadeByMoritz/Sputnik-Bootmanager | Zugriff/Name nicht bestätigt | GRUB-Theme und Rust-Bootsplash | Vorlagen lokal |
-| [MadeByMoritz/Sanctuary](https://github.com/MadeByMoritz/Sanctuary) | public, leer | Recovery, Diagnose, Reparatur und Backup | Vorlagen lokal |
-| [MadeByMoritz/Zenit](https://github.com/MadeByMoritz/Zenit) | public, leer | Hardware-, Treiber-, Firmware- und fwupd-Integration | Vorlagen lokal |
-| [MadeByMoritz/Daybreak](https://github.com/MadeByMoritz/Daybreak) | public, leer | Ersteinrichtung und First-Boot-Assistent | Vorlagen lokal |
-| [MadeByMoritz/StarSync](https://github.com/MadeByMoritz/StarSync) | public, leer | Android-Companion, Mirroring, Clipboard, Netzwerk und Geräteverwaltung | Vorlagen lokal |
-| [MadeByMoritz/MoritzEdit-Neo](https://github.com/MadeByMoritz/MoritzEdit-Neo) | public, Fork von MoritzEdit | vollständige GUI des MoritzEdit-Ökosystems | Vorlagen lokal; vorhandenen Fork erhalten |
+| [styleguide-for-all](https://github.com/MadeByMoritz/Styleguide-for-all) | privat | gemeinsamer Styleguide | ausschließlich lesbar; kein Push, PR nur nach vorheriger Zustimmung |
+| [MadeByMoritz/Kosmos](https://github.com/MadeByMoritz/Kosmos) | public | Installer und Installer-ISO | [Draft-PR #1](https://github.com/MadeByMoritz/Kosmos/pull/1); Dokumentation geplant |
+| [MadeByMoritz/Eclipse](https://github.com/MadeByMoritz/Eclipse) | public | APT-Archiv und Release-Infrastruktur | [Draft-PR #1](https://github.com/MadeByMoritz/Eclipse/pull/1); Dokumentation geplant |
+| [MadeByMoritz/PinkPkg](https://github.com/MadeByMoritz/PinkPkg) | public | APT-kompatible CLI und Updates | [Draft-PR #1](https://github.com/MadeByMoritz/PinkPkg/pull/1); Dokumentation geplant |
+| [MadeByMoritz/Sputnik-Bootmanager](https://github.com/MadeByMoritz/Sputnik-Bootmanager) | public | GRUB-Theme und Bootsplash | [Draft-PR #1](https://github.com/MadeByMoritz/Sputnik-Bootmanager/pull/1); Dokumentation geplant |
+| [MadeByMoritz/Sanctuary](https://github.com/MadeByMoritz/Sanctuary) | public | Recovery und Backup | [Draft-PR #1](https://github.com/MadeByMoritz/Sanctuary/pull/1); Dokumentation geplant |
+| [MadeByMoritz/Zenit](https://github.com/MadeByMoritz/Zenit) | public | Hardware, Treiber und Firmware | [Draft-PR #1](https://github.com/MadeByMoritz/Zenit/pull/1); Dokumentation geplant |
+| [MadeByMoritz/Daybreak](https://github.com/MadeByMoritz/Daybreak) | public | Ersteinrichtung | [Draft-PR #1](https://github.com/MadeByMoritz/Daybreak/pull/1); Dokumentation geplant |
+| [MadeByMoritz/StarSync](https://github.com/MadeByMoritz/StarSync) | public | Android-Geräteintegration | [Draft-PR #1](https://github.com/MadeByMoritz/StarSync/pull/1); Dokumentation geplant |
+| [MadeByMoritz/MoritzEdit-Neo](https://github.com/MadeByMoritz/MoritzEdit-Neo) | public | eigenständige GUI für MoritzEdit | [Draft-PR #1](https://github.com/MadeByMoritz/MoritzEdit-Neo/pull/1); Fork erhalten; GUI geplant |
 
 ## Kurzbeschreibungen
 

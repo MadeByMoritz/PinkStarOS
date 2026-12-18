@@ -25,7 +25,7 @@ Zusätzliche Umsetzungsunterlagen:
 - [SYSTEM-SERVICE-PREPARATION.md](SYSTEM-SERVICE-PREPARATION.md) — DNS, NTP, Firewall, AppArmor, SSH und Dienst-Hardening.
 - [IMPLEMENTATION-ORDER.md](IMPLEMENTATION-ORDER.md) — Abhängigkeiten, Gates und Umsetzungsreihenfolge.
 - [STYLEGUIDE-FOR-ALL.md](STYLEGUIDE-FOR-ALL.md) — gemeinsame Produkt-, UX-, Rust-, Security- und Dokumentationsregeln.
-- [repo-vorlagen/](repo-vorlagen/README.md) — vorbereitete, noch nicht veröffentlichte Projektunterlagen.
+- [repo-vorlagen/](repo-vorlagen/README.md) — Vorlagen; erweiterte Projektunterlagen sind in neun offenen Draft-PRs.
 
 ## Festgelegte Entscheidungen (Moritz, 17.12.2026)
 

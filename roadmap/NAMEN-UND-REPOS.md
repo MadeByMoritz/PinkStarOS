@@ -1,6 +1,6 @@
 # Namen, Repositories und Zuständigkeiten
 
-PinkStarOS von MoritzLabs, Quellorganisation MadeByMoritz. Die nachstehenden Namen ersetzen die früheren Arbeitsnamen verbindlich für die Planung. Die meisten Komponenten-Repositories wurden angelegt; ein tatsächlicher Push wurde mit dem aktiven Session-Zugang abgelehnt. Siehe [Repository-Vorlagen](repo-vorlagen/README.md).
+PinkStarOS von MoritzLabs, Quellorganisation MadeByMoritz. Die nachstehenden Namen ersetzen die früheren Arbeitsnamen verbindlich für die Planung. Die neun Komponenten-Repositories besitzen offene Draft-PRs mit den Projektunterlagen; diese sind noch nicht gemergt. Siehe [Repository-Vorlagen](repo-vorlagen/README.md).
 
 | Produkt | Repo (Vorschlag bzw. vorhanden) | Aufgabe |
 |---|---|---|
@@ -18,7 +18,7 @@ PinkStarOS von MoritzLabs, Quellorganisation MadeByMoritz. Die nachstehenden Nam
 | Sanctuary | MadeByMoritz/Sanctuary | Recovery, Backup und Wiederherstellung für PinkStarOS |
 | Zenit | MadeByMoritz/Zenit | Hardware-, Treiber- und Firmwareintegration für PinkStarOS |
 | MoritzEdit Neo | MadeByMoritz/MoritzEdit-Neo | Fork von MoritzEdit mit vollständiger VS-Code-ähnlicher GUI für PinkStarOS |
-| Styleguide-for-all | Adresse/Zugriff zu verifizieren | Bestehender gemeinsamer Styleguide; ausschließlich lesen, kein Push, PR nur mit vorheriger Zustimmung |
+| Styleguide-for-all | [MadeByMoritz/Styleguide-for-all](https://github.com/MadeByMoritz/Styleguide-for-all) (privat) | Bestehender gemeinsamer Styleguide; ausschließlich lesen, kein Push, PR nur mit vorheriger Zustimmung |
 
 Browser-Branding ist kein eigenes Repository. Keine Browser-Engine wird gepatcht oder ersetzt.
 
