@@ -14,7 +14,7 @@ Dazu ein USB-Stick ab 4 GB. UEFI und BIOS gehen beide. Mit eingeschaltetem Secur
 
 ## 1. ISO laden und prüfen
 
-`PinkStarOS-amd64.iso` und `PinkStarOS-amd64.iso.sha256` aus dem [Release](https://github.com/MadeByMoritz/PinkStarOS/releases/tag/v1.0.0) in denselben Ordner laden.
+`PinkStarOS-amd64.iso` und `PinkStarOS-amd64.iso.sha256` aus dem [Release](https://github.com/MadeByMoritz/PinkStarOS/releases/tag/v1.0.1) in denselben Ordner laden.
 
 ```sh
 sha256sum -c PinkStarOS-amd64.iso.sha256
@@ -55,7 +55,16 @@ sudo dd if=PinkStarOS-amd64.iso of=/dev/rdiskN bs=4m
 
 ### Ventoy
 
-Die ISO startet über dieselben Wege wie ein Debian-Installationsmedium, mit Ventoy ist sie aber nicht getestet. Wer es probiert: Der sichere Weg bleibt, die ISO als Abbild zu schreiben.
+Auf einen Stick mit [Ventoy](https://www.ventoy.net) wird die ISO einfach als Datei kopiert; im Menü von Ventoy wählt man sie dann aus. Geprüft mit Ventoy 1.1.19.
+
+Wichtig ist, dass die Datei ganz auf dem Stick ankommt: Nach dem Kopieren `sync` abwarten oder den Stick über „Auswerfen“ entfernen, nicht einfach abziehen. Eine große Datei steht sonst nur zum Teil auf dem Stick, und der Installer bricht später bei „Medium und Laufwerke prüfen“ ab. Ob die Datei stimmt, zeigt nach erneutem Einstecken:
+
+```sh
+cd /media/$USER/Ventoy
+sha256sum PinkStarOS-amd64.iso
+```
+
+Die Zeichenfolge muss mit der in `PinkStarOS-amd64.iso.sha256` übereinstimmen.
 
 ## 3. Vom Stick starten
 
@@ -66,6 +75,8 @@ Beim Einschalten das Startmenü des Rechners öffnen (meist F12, F10, F9 oder Es
 - Unter **Mehr**: ein einfacher Grafikmodus, die Installation über die serielle Konsole, die Firmware-Einstellungen.
 
 ## 4. Den Seiten folgen
+
+Auf der ersten Seite steht neben der Sprache der Haken **Musik während der Installation**: ein leiser Chiptune, der läuft, solange installiert wird. Der Knopf „Musik“ auf der Seite der Installation (in der Textoberfläche die Taste M) schaltet ihn jederzeit ab und wieder an.
 
 Kosmos fragt nacheinander nach Sprache, Tastatur, Region, Netzwerk, Art des Systems (Desktop mit Orbit oder Server), Programmen, Dateisystem, Laufwerken, Benutzer und Diensten. Erst nach dem Haken und „Jetzt installieren“ in der Zusammenfassung wird etwas verändert.
 
@@ -87,9 +98,11 @@ Am Ende neu starten und den Stick abziehen.
 
 ## Wenn etwas nicht geht
 
+- **Abbruch bei „Medium und Laufwerke prüfen“:** Dateien auf dem Stick stimmen nicht mit ihren Prüfsummen überein. An den Laufwerken ist dann nichts verändert. Fast immer wurde der Stick nicht vollständig beschrieben oder die ISO unvollständig geladen: Prüfsumme der ISO vergleichen und den Stick neu beschreiben, bei Ventoy die Datei neu kopieren und das Schreiben abwarten.
+- **Keine Musik:** Sie ist eine Zugabe. Findet der Installer keine Soundkarte oder ist sie stumm geschaltet, bleibt es still; die Installation läuft davon unberührt.
 - **Kein Bild im grafischen Installer:** im Bootmenü „(Text)“ oder unter „Mehr“ den einfachen Grafikmodus wählen.
 - **Der Rechner startet nicht vom Stick:** Stick neu als Abbild schreiben und die Prüfsumme der ISO kontrollieren; im Firmware-Menü den Start von USB erlauben.
 - **Secure Boot und ZFS:** Für ZFS Secure Boot in der Firmware abschalten oder ext4 beziehungsweise Btrfs wählen.
 - Das Protokoll der Installation liegt während der Installation in `/run/kosmos/install.log` und danach im neuen System unter `/var/log/kosmos/`.
 
-Was mit Version 1.0.0 geprüft ist und was nicht, steht in [Stand und Prüfungen von 1.0.0](RELEASE-1.0.0.md).
+Was mit Version 1.0.1 geprüft ist und was nicht, steht in [Stand und Prüfungen von 1.0.1](RELEASE-1.0.1.md).

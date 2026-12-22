@@ -1,11 +1,11 @@
-# Was in PinkStarOS 1.0.0 drin ist
+# Was in PinkStarOS 1.0.1 drin ist
 
-PinkStarOS 1.0.0 besteht aus Debian 13 „trixie“ (amd64) und den Projekten unten. Die ISO nimmt von jedem Projekt genau die genannte Version; welche Dateien das sind, legt [`manifests/components.tsv`](https://github.com/MadeByMoritz/Kosmos/blob/v1.0.0/manifests/components.tsv) in Kosmos mit Prüfsummen fest.
+PinkStarOS 1.0.1 besteht aus Debian 13 „trixie“ (amd64) und den Projekten unten. Die ISO nimmt von jedem Projekt genau die genannte Version; welche Dateien das sind, legt [`manifests/components.tsv`](https://github.com/MadeByMoritz/Kosmos/blob/v1.0.1/manifests/components.tsv) in Kosmos mit Prüfsummen fest.
 
 | Projekt | Version | Aufgabe | Pakete |
 |---|---|---|---|
 | [Orbit](https://github.com/MadeByMoritz/orbit) | [1.2.0](https://github.com/MadeByMoritz/orbit/releases/tag/v1.2.0) | Desktop: Compositor, Leiste, Anmeldung, Sperrbildschirm, Einstellungen, Terminal Komet, Dateimanager, Systemmonitor, Rechner, Bildbetrachter, Starsnip, Schlüsselbund Kryorbit, Themen, Symbole, Schriften | `orbit-desktop` und 24 weitere `orbit-*`, `kryorbit` |
-| [Kosmos](https://github.com/MadeByMoritz/Kosmos) | [1.0.0](https://github.com/MadeByMoritz/Kosmos/releases/tag/v1.0.0) | Installer, Bau der ISO, Identität des Systems | `kosmos` (nur auf dem Medium), `pinkstaros-base` |
+| [Kosmos](https://github.com/MadeByMoritz/Kosmos) | [1.0.1](https://github.com/MadeByMoritz/Kosmos/releases/tag/v1.0.1) | Installer mit Musik beim Installieren, Bau der ISO, Identität des Systems | `kosmos` (nur auf dem Medium), `pinkstaros-base` |
 | [Sputnik](https://github.com/MadeByMoritz/Sputnik-Bootmanager) | [1.2.0](https://github.com/MadeByMoritz/Sputnik-Bootmanager/releases/tag/v1.2.0) | Bootmenü (GRUB-Thema) und Bootsplash | `sputnik-grub`, `sputnik-splash` |
 | [DayBreak](https://github.com/MadeByMoritz/Daybreak) | [1.0.4](https://github.com/MadeByMoritz/Daybreak/releases/tag/v1.0.4) | Ersteinrichtung nach der ersten Anmeldung | `daybreak` |
 | [PinkPkg](https://github.com/MadeByMoritz/PinkPkg) | [1.1.2](https://github.com/MadeByMoritz/PinkPkg/releases/tag/v1.1.2) | Pakete und Updates für Debian und PinkStarOS in einem Befehl | `pinkpkg` |
@@ -15,7 +15,7 @@ PinkStarOS 1.0.0 besteht aus Debian 13 „trixie“ (amd64) und den Projekten un
 | [MoritzEdit Neo](https://github.com/MadeByMoritz/MoritzEdit-Neo) | [1.0.2](https://github.com/MadeByMoritz/MoritzEdit-Neo/releases/tag/v1.0.2) | grafischer Editor, zur Auswahl bei der Installation | `moritzedit-neo` |
 | [Moritz Fonts](https://github.com/MadeByMoritz/fonts) | [1.3](https://github.com/MadeByMoritz/fonts/releases/tag/v1.3) | Moritz Beat, Pulse, Code, Rhythm samt Kursiven | in `orbit-fonts`, im Bootmenü und in MoritzEdit Neo |
 
-Nicht in 1.0.0: [StarSync](https://github.com/MadeByMoritz/StarSync), die Anbindung von Android-Geräten. Davon gibt es bisher die Spezifikation, kein Programm.
+Noch nicht dabei: [StarSync](https://github.com/MadeByMoritz/StarSync), die Anbindung von Android-Geräten. Sie ist für PinkStarOS 1.1 oder 1.2 vorgesehen; bisher gibt es die Spezifikation, kein Programm.
 
 ## Sprache und Lizenz
 
