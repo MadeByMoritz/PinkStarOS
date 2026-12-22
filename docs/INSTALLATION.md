@@ -14,16 +14,16 @@ Dazu ein USB-Stick ab 4 GB. UEFI und BIOS gehen beide. Mit eingeschaltetem Secur
 
 ## 1. ISO laden und prüfen
 
-`PinkStarOS-amd64.iso` und `PinkStarOS-amd64.iso.sha256` aus dem [Release](https://github.com/MadeByMoritz/PinkStarOS/releases/tag/v1.0.1) in denselben Ordner laden.
+`PinkStarOS-1.0.2-amd64.iso` und `PinkStarOS-1.0.2-amd64.iso.sha256` aus dem [Release](https://github.com/MadeByMoritz/PinkStarOS/releases/tag/v1.0.2) in denselben Ordner laden.
 
 ```sh
-sha256sum -c PinkStarOS-amd64.iso.sha256
+sha256sum -c PinkStarOS-1.0.2-amd64.iso.sha256
 ```
 
 Unter Windows in der PowerShell, die ausgegebene Zeichenfolge muss mit der in der `.sha256`-Datei übereinstimmen:
 
 ```powershell
-Get-FileHash .\PinkStarOS-amd64.iso -Algorithm SHA256
+Get-FileHash .\PinkStarOS-1.0.2-amd64.iso -Algorithm SHA256
 ```
 
 ## 2. Auf einen USB-Stick schreiben
@@ -35,7 +35,7 @@ Get-FileHash .\PinkStarOS-amd64.iso -Algorithm SHA256
 `/dev/sdX` ist der Stick, nicht eine Partition darauf. `lsblk` zeigt, welches Laufwerk es ist.
 
 ```sh
-sudo dd if=PinkStarOS-amd64.iso of=/dev/sdX bs=4M conv=fsync status=progress
+sudo dd if=PinkStarOS-1.0.2-amd64.iso of=/dev/sdX bs=4M conv=fsync status=progress
 ```
 
 ### Windows
@@ -50,7 +50,7 @@ Ein eigenes Windows-Programm von PinkStarOS zum Beschreiben des Sticks gibt es i
 
 ```sh
 diskutil unmountDisk /dev/diskN
-sudo dd if=PinkStarOS-amd64.iso of=/dev/rdiskN bs=4m
+sudo dd if=PinkStarOS-1.0.2-amd64.iso of=/dev/rdiskN bs=4m
 ```
 
 ### Ventoy
@@ -61,10 +61,10 @@ Wichtig ist, dass die Datei ganz auf dem Stick ankommt: Nach dem Kopieren `sync`
 
 ```sh
 cd /media/$USER/Ventoy
-sha256sum PinkStarOS-amd64.iso
+sha256sum PinkStarOS-1.0.2-amd64.iso
 ```
 
-Die Zeichenfolge muss mit der in `PinkStarOS-amd64.iso.sha256` übereinstimmen.
+Die Zeichenfolge muss mit der in `PinkStarOS-1.0.2-amd64.iso.sha256` übereinstimmen.
 
 ## 3. Vom Stick starten
 
@@ -105,4 +105,4 @@ Am Ende neu starten und den Stick abziehen.
 - **Secure Boot und ZFS:** Für ZFS Secure Boot in der Firmware abschalten oder ext4 beziehungsweise Btrfs wählen.
 - Das Protokoll der Installation liegt während der Installation in `/run/kosmos/install.log` und danach im neuen System unter `/var/log/kosmos/`.
 
-Was mit Version 1.0.1 geprüft ist und was nicht, steht in [Stand und Prüfungen von 1.0.1](RELEASE-1.0.1.md).
+Was mit Version 1.0.2 geprüft ist und was nicht, steht in [Stand und Prüfungen von 1.0.2](RELEASE-1.0.2.md).
