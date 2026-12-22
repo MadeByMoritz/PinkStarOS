@@ -1,5 +1,7 @@
 # Namen, Repositories und Zuständigkeiten
 
+> **Stand 22.12.2026:** Die Tabelle unten ist der Vorschlag vom 17.12.2026. Die Namen und Repositories von heute stehen in [Was drin ist](../docs/KOMPONENTEN.md): Nova heißt Kosmos, Perihel Sputnik, Aurora DayBreak, Apsis PinkPkg, Umbra Sanctuary, Parallax StarSync; das Programm für Bildschirmfotos heißt Starsnip und gehört zu Orbit.
+
 PinkStarOS von MoritzLabs, Quellorganisation MadeByMoritz. Astronomie-Thema (kurze Namen wie Orbit und Komet). Namen sind Vorschläge; Verfügbarkeit von CLI-Namen, Repository-Namen, Marken und Domains vor Festlegung prüfen. Keine neuen Repos wurden durch diese Roadmap angelegt.
 
 | Produkt | Repo (Vorschlag bzw. vorhanden) | Aufgabe |

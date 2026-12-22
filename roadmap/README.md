@@ -1,5 +1,7 @@
 # PinkStarOS — Entwicklungsroadmap
 
+> **Stand 22.12.2026:** PinkStarOS 1.0.0 ist erschienen. Diese Seiten sind die Planung vom 17.12.2026 und bleiben als solche stehen; die Arbeitsnamen darin (Nova, Perihel, Aurora, Apsis, Umbra, Parallax, Nebel, Quasar) gibt es so nicht mehr. Was daraus geworden ist und welche Version zu 1.0.0 gehört, steht in [Was drin ist](../docs/KOMPONENTEN.md), was geprüft wurde in [Stand und Prüfungen von 1.0.0](../docs/RELEASE-1.0.0.md). Die Häkchen unten wurden nicht nachgezogen.
+
 Stand: 17.12.2026. PinkStarOS ist das Betriebssystem von MoritzLabs auf Debian 13 (Trixie). Orbit DE ist ein eigenständiges Rust-Projekt. Diese Roadmap beschreibt Planung, nicht bereits implementierte Funktionen.
 
 ## Reihenfolge
