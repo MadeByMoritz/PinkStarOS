@@ -143,6 +143,7 @@ In einer virtuellen Maschine installiert (Desktop, ext4, UEFI), danach am Anmeld
 - `starsnip --screen` nimmt auf und zeigt das Ergebnis; die Druck-Taste legt ein weiteres Bild ab.
 - Komet, die Einstellungen und MoritzEdit Neo starten. `zenit diagnose` ordnet Kernelmodule ihren Paketen zu, `pinkpkg catalog` nennt alle Projekte mit den neuen Versionen, `mzed --version` antwortet.
 - 41 Schnitte sind installiert: 35 der Moritz Fonts und 6 von Moritz Groove.
+- Die Sicherheitskorrektur am Terminal wurde auf einem zweiten frisch installierten System nachgestellt (nach Erscheinen dieser Version): Eine Datei mit der Abfrage, die in 1.0.3 einen Befehl ausführen ließ, wurde in Komet 1.3.0 und im eingebauten Terminal von MoritzEdit Neo 1.0.3 mit `cat` angezeigt. In beiden wird nichts ausgeführt.
 - Kein Dienst ist fehlgeschlagen, das System fährt sauber herunter.
 
 ## StarSync
@@ -160,7 +161,6 @@ Geprüft mit emulierten Geräten (Android 10 bis 15) über die USB-Strecke: Kopp
 - **Der ISO-Modus von Rufus.** Geprüft sind das Schreiben als Abbild und Ventoy.
 - **Kryorbit auf einem echten System:** Neuanmeldung nach der Umstellung, Programme mit eigenem Profil, ein echtes Flatpak.
 - **Die ARM-Programme und der Windows-Installer von mzed** wurden gebaut, aber nicht ausgeführt.
-- **Das eingebaute Terminal von MoritzEdit Neo** hat dieselbe Korrektur und denselben Test wie Komet; am laufenden Programm wurde sie nur in Komet nachgestellt.
 
 ## Bekannte Grenzen
 
