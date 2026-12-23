@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MOL-1.0
 """PinkStarOS – fünfzehn Hintergründe im Stil alter Hersteller-Hintergründe der Nullerjahre.
 
 Moritz hat fünfzehn Vorlagen geschickt (Toshiba, Lenovo, Dell, Windows 7, Sony, Acer). Die Bilder hier sind

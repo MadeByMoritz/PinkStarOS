@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MOL-1.0
 """Baut das komplette PinkStarOS-Logo-Paket.
 
 Das Logo (Stand 14.12.2026, von Moritz ausgewählt):

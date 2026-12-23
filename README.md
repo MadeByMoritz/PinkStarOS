@@ -9,7 +9,7 @@
 
 PinkStarOS ist das Betriebssystem von [MoritzLabs](https://moritzlabs.de): Debian 13 für amd64 mit dem eigenen Desktop Orbit, eigenem Installer, eigenem Bootmenü und eigenen Schriften. Alles, was PinkStarOS selbst beisteuert, ist in Rust geschrieben. Pakete und Sicherheitsupdates kommen unverändert von Debian.
 
-[Version 1.0.3 herunterladen](https://github.com/MadeByMoritz/PinkStarOS/releases/tag/v1.0.3) · [Installieren](docs/INSTALLATION.md) · [Was drin ist](docs/KOMPONENTEN.md) · [Stand und Prüfungen von 1.0.2](docs/RELEASE-1.0.2.md)
+[Version 1.0.4 herunterladen](https://github.com/MadeByMoritz/PinkStarOS/releases/tag/v1.0.4) · [Installieren](docs/INSTALLATION.md) · [Was drin ist](docs/KOMPONENTEN.md) · [Stand und Prüfungen von 1.0.4](docs/RELEASE-1.0.4.md)
 
 ## Was man bekommt
 
@@ -21,7 +21,8 @@ PinkStarOS ist das Betriebssystem von [MoritzLabs](https://moritzlabs.de): Debia
 - **Zenit** für Hardware: Treiber, Firmware und BIOS-Updates mit Vorschau und Weg zurück.
 - **Sanctuary** für den Notfall: Wiederherstellungspunkte, Abbilder ganzer Laufwerke und ein startfähiges Recovery-Medium.
 - **MoritzEdit** im Terminal (`mzed`) und **MoritzEdit Neo** als grafischer Editor.
-- Die **Moritz Fonts** 1.3: Moritz Beat, Moritz Pulse, Moritz Code und Moritz Rhythm.
+- Die **Moritz Fonts** 1.3: Moritz Beat, Moritz Pulse, Moritz Code und Moritz Rhythm. Dahinter **Moritz Groove** für alles, was ihnen fehlt: andere Schriften der Welt, Mathematik und Symbole.
+- **StarSync** zum Nachinstallieren (`sudo pinkpkg install starsync`): verbindet ein Android-Gerät über USB oder Bluetooth, mit Benachrichtigungen, gemeinsamer Zwischenablage, Dateien und dem Bildschirm des Geräts als Fenster.
 
 Die Versionen, Repositories und Pakete stehen in [Was drin ist](docs/KOMPONENTEN.md).
 
@@ -35,11 +36,11 @@ Die ISO enthält alle Pakete, eine Internetverbindung ist für die Installation 
 | Platz für das System | 5 GB | 14 GB |
 | Arbeitsspeicher | 2 GB | 4 GB |
 
-1. `PinkStarOS-1.0.3-amd64.iso` und `PinkStarOS-1.0.3-amd64.iso.sha256` aus dem [Release](https://github.com/MadeByMoritz/PinkStarOS/releases/tag/v1.0.3) laden und prüfen: `sha256sum -c PinkStarOS-1.0.3-amd64.iso.sha256`.
+1. `PinkStarOS-1.0.4-amd64.iso` und `PinkStarOS-1.0.4-amd64.iso.sha256` aus dem [Release](https://github.com/MadeByMoritz/PinkStarOS/releases/tag/v1.0.4) laden und prüfen: `sha256sum -c PinkStarOS-1.0.4-amd64.iso.sha256`.
 2. Die ISO auf einen USB-Stick schreiben. **Alles auf dem Stick wird gelöscht.** Unter Linux, `/dev/sdX` ist der Stick:
 
    ```sh
-   sudo dd if=PinkStarOS-1.0.3-amd64.iso of=/dev/sdX bs=4M conv=fsync status=progress
+   sudo dd if=PinkStarOS-1.0.4-amd64.iso of=/dev/sdX bs=4M conv=fsync status=progress
    ```
 
    Mit einem Ventoy-Stick reicht es, die ISO darauf zu kopieren. Unter Windows und macOS steht der Weg in [Installieren](docs/INSTALLATION.md).
@@ -49,7 +50,7 @@ Die ISO enthält alle Pakete, eine Internetverbindung ist für die Installation 
 
 | Ordner | Inhalt |
 |---|---|
-| [`docs/`](docs) | Installation, Bestandteile, Stand der Versionen 1.0.3 bis 1.0.0, die ursprüngliche [Spezifikation](docs/spezifikation.md) |
+| [`docs/`](docs) | Installation, Bestandteile, Stand der Versionen 1.0.4 bis 1.0.0, die ursprüngliche [Spezifikation](docs/spezifikation.md) |
 | [`branding/`](branding/README.md) | Logo, Farben, Favicons, App-Icons, Hintergründe und die Skripte, die sie bauen |
 | [`fonts/`](fonts/README.md) | die fertigen Dateien der Moritz Fonts 1.3 |
 | [`roadmap/`](roadmap/README.md) | die Planung vom Dezember 2026 mit dem Stand von heute |
