@@ -21,6 +21,14 @@ sudo pinkpkg update && sudo pinkpkg upgrade
 
 Danach einmal ab- und wieder anmelden. Wer von 1.0.0 bis 1.0.2 kommt und noch das blaue Bootmenü sieht: `sudo sputnik-grub-theme install`.
 
+## Seit dem Erscheinen
+
+Diese Änderungen kommen über `sudo pinkpkg update && sudo pinkpkg upgrade`; die ISO 1.0.4 selbst ist unverändert.
+
+- **[Orbit 1.3.1](https://github.com/MadeByMoritz/orbit/releases/tag/v1.3.1), 23. Dezember 2026.** Komet behält seinen Prompt nach `su`, `sudo` und `bash` (der Haken dafür war seit Orbit 1.1 im Paket, wurde aber nie eingeschaltet; aufgefallen auf echter Hardware). Und der oben als offen genannte Fall „Rechner mit falscher Hardware-Uhr“ ist gelöst: `orbit-clock-rescue` stellt eine Uhr, die hinter den Zertifikaten aller Nameserver liegt, auf den Beginn des jüngsten Zertifikats vor; danach lösen Namen auf und der Zeitdienst holt die genaue Zeit. In einer virtuellen Maschine mit Hardware-Uhr im Jahr 2001 stimmte die Uhr 13 Sekunden nach dem Start. Ein frisch von dieser ISO installiertes System hat das erst nach dem ersten Update; ein Rechner mit leerer Uhrenbatterie braucht dafür einmal `sudo date -s "JJJJ-MM-TT HH:MM"`.
+- **[StarSync 1.0.0](https://github.com/MadeByMoritz/StarSync/releases/tag/v1.0.0), 23. Dezember 2026.** StarSync lief zum ersten Mal auf einem echten Telefon, über Kabel und über Bluetooth. Neu: Die schwarze Entsperrseite (Android gibt sie an keine Kopie des Bildschirms) wird im Fenster erklärt, die PIN lässt sich auf der Tastatur des Rechners tippen; die Knöpfe unter dem Bild stehen in einer Reihe.
+- **Entschieden:** Das fertig gebaute ZFS-Modul bleibt auf der ISO (siehe „Lizenzen auf dem Medium“).
+
 ## Die ISO
 
 | | |

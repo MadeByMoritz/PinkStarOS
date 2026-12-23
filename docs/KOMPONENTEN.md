@@ -16,7 +16,9 @@ PinkStarOS 1.0.4 besteht aus Debian 13 „trixie“ (amd64) und den Projekten un
 | [Moritz Fonts](https://github.com/MadeByMoritz/fonts) | [1.3](https://github.com/MadeByMoritz/fonts/releases/tag/v1.3) | Moritz Beat, Pulse, Code, Rhythm samt Kursiven | in `orbit-fonts`, im Bootmenü und in MoritzEdit Neo |
 | [Moritz Groove](https://github.com/MadeByMoritz/fonts) | [1.1](https://github.com/MadeByMoritz/fonts/releases/tag/groove-v1.1) | Ausweichschrift für andere Schriften der Welt, Mathematik und Symbole | in `orbit-fonts` |
 
-Nicht auf der ISO, aber zum Nachinstallieren: [StarSync](https://github.com/MadeByMoritz/StarSync) [0.3.0](https://github.com/MadeByMoritz/StarSync/releases/tag/v0.3.0), die Anbindung von Android-Geräten über USB und Bluetooth (Benachrichtigungen, Zwischenablage, Dateien, Medientasten, der Bildschirm des Geräts als Fenster mit Ton und Bedienung). `sudo pinkpkg install starsync` holt das Paket; die App für das Gerät liegt danach unter `/usr/share/starsync/starsync.apk`. Fest zum System gehört StarSync ab PinkStarOS 1.1 oder 1.2. Was damit geprüft ist, steht in [Stand und Prüfungen von 1.0.4](RELEASE-1.0.4.md).
+Nicht auf der ISO, aber zum Nachinstallieren: [StarSync](https://github.com/MadeByMoritz/StarSync) [1.0.0](https://github.com/MadeByMoritz/StarSync/releases/tag/v1.0.0), die Anbindung von Android-Geräten über USB und Bluetooth (Benachrichtigungen, Zwischenablage, Dateien, Medientasten, der Bildschirm des Geräts als Fenster mit Ton und Bedienung). `sudo pinkpkg install starsync` holt das Paket; die App für das Gerät liegt danach unter `/usr/share/starsync/starsync.apk`. Fest zum System gehört StarSync ab PinkStarOS 1.1 oder 1.2. Was damit geprüft ist, steht in [Stand und Prüfungen von 1.0.4](RELEASE-1.0.4.md).
+
+Seit dem Erscheinen der ISO gibt es [Orbit 1.3.1](https://github.com/MadeByMoritz/orbit/releases/tag/v1.3.1) (Komet behält seinen Prompt nach `su` und `sudo`; ein Rechner, dessen Uhr ihre Zeit verloren hat, findet zu einer brauchbaren Uhr zurück). `sudo pinkpkg update && sudo pinkpkg upgrade` holt es; auf der ISO 1.0.4 ist noch Orbit 1.3.0.
 
 ## Sprache und Lizenz
 
